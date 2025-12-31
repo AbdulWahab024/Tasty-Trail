@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "926751982300",
+    "project_id": "tasty-trail-853da",
+    "storage_bucket": "tasty-trail-853da.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:926751982300:android:9596db2eab26c61a942a19",
+        "android_client_info": {
+          "package_name": "com.example.tasty_trail"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAUrRppaQ7Y2znZ6wJqTjJQcsschjgbM_8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
